@@ -72,8 +72,23 @@
     
     <nav>
         <a href="index.php" class="active">Home</a>
-        <a href="profile.php">Profile</a>
-        <a href="auth/logout.php" style="margin-left: auto; background-color: #cc0000;">Log Out</a>
+        <a href="ticket_purchase.php">buy ticket</a>
+        <a href="profile.php" style="margin-left: auto">Profile</a>
+
+        <!-- replace logout with logo of a door? -->
+        <a href="auth/logout.php" id="logout-btn" style="background-color: #cc0000;">Log Out</a> 
     </nav>
+
+    <script>
+        document.getElementById('logout-btn').onclick = function(e) {
+            // use html popup
+            const confirmed = confirm("Are you sure about that?");
+            
+            if (!confirmed) {
+                //cancelled
+                e.preventDefault();
+            }
+        };
+    </script>
     
     <main>

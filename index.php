@@ -10,7 +10,7 @@ require_once 'includes/header.php';
 <h2>Dashboard</h2>
 <br>
 <p>Welcome back, <strong><?= htmlspecialchars($_SESSION['name']) ?></strong>!</p>
-<p>Your role is: <span style="color: blue; font-weight: bold;"><?= htmlspecialchars($_SESSION['role']) ?></span></p>
+<p>You are a <span style="color: blue; font-weight: bold;"><?= htmlspecialchars($_SESSION['role']) ?></span></p>
 
 <?php 
 // Include the bottom closing tags!
