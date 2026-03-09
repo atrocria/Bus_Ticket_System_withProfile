@@ -4,13 +4,12 @@ require_once 'config/database.php';
 require_once 'includes/header.php';
 ?>
 
-<h2>User Section</h2>
-
 <!-- Profile (locked name + email) -->
 <section>
-    <h3>Profile</h3>
-    <p><strong>Name:</strong> <?= htmlspecialchars($_SESSION['name'] ?? '') ?></p>
-    <p><strong>Email:</strong> <?= htmlspecialchars($_SESSION['email'] ?? '') ?></p>
+    <h2>Profile</h2>
+    <h2>--------------------------------</h2>
+    <p><strong>Name:</strong> <?= htmlspecialchars($_SESSION['name'] ?? 'N/a') ?></p>
+    <p><strong>Email:</strong> <?= htmlspecialchars($_SESSION['email'] ?? 'N/a') ?></p>
 </section>
 
 <!-- Profile Photo Upload -->

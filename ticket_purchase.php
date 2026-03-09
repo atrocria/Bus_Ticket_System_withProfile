@@ -1,10 +1,7 @@
 <?php
-session_start();
-
-if (!isset($_SESSION['user_id'])) {
-    header("Location: login.php");
-    exit();
-}
+require_once 'includes/auth.php';
+require_once 'config/database.php';
+require_once 'includes/header.php';
 ?>
 
 <!DOCTYPE html>
@@ -20,12 +17,12 @@ if (!isset($_SESSION['user_id'])) {
             box-sizing: border-box;
         }
 
-        body {
+        /* body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             min-height: 100vh;
             padding: 20px;
-        }
+        } */
 
         .container {
             max-width: 1200px;
@@ -62,6 +59,8 @@ if (!isset($_SESSION['user_id'])) {
             color: #333;
             font-weight: 600;
         }
+
+        
 
         input, select {
             width: 100%;
@@ -178,8 +177,8 @@ if (!isset($_SESSION['user_id'])) {
 <body>
     <div class="container">
         <div class="header">
-            <h1>🚌 Bus Ticket Booking</h1>
-            <p>Find and book your next journey</p>
+            <h1 style="color: black;">🚌 Bus Ticket Booking</h1>
+            <p style="color: black;">Find and book your next journey</p>
         </div>
 
         <div class="booking-section">

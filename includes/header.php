@@ -65,6 +65,14 @@
 </head>
 <body>
 
+
+
+<!--  -->
+<!-- add: tag by selection add deeper blue color. rn its only "home" that is colored dark blue always -->
+<!--  -->
+
+
+
 <div class="container">
     <header>
         <h1>🚌 TARIAN_Bus</h1>
@@ -72,7 +80,8 @@
     
     <nav>
         <a href="index.php" class="active">Home</a>
-        <a href="ticket_purchase.php">buy ticket</a>
+        <a href="ticket_purchase.php">buy ticket (example ai)</a>
+        <a href="tickets.php">buy ticket (WIP)</a>
         <a href="profile.php" style="margin-left: auto">Profile</a>
 
         <!-- replace logout with logo of a door? -->
