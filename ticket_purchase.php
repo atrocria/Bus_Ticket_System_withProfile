@@ -175,7 +175,6 @@ require_once 'includes/header.php';
     </style>
 </head>
 <body>
-    <div class="container">
         <div class="header">
             <h1 style="color: black;">🚌 Bus Ticket Booking</h1>
             <p style="color: black;">Find and book your next journey</p>
@@ -226,7 +225,6 @@ require_once 'includes/header.php';
                 </div>
             </div>
         </div>
-    </div>
 
     <script>
         // Mock data - replace with actual API calls

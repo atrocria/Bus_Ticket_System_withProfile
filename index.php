@@ -7,6 +7,9 @@ require_once 'config/database.php';
 require_once 'includes/header.php';
 ?>
 
+<!-- check is js is allowed in user browser -->
+<!-- cron / wait for site to load first? -->
+
 <h2>Dashboard</h2>
 <br>
 <p>Welcome back, <strong><?= htmlspecialchars($_SESSION['name']) ?></strong>!</p>
